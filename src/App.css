@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+body {
+  background-color: black
+}
+
+.card-list::-webkit-scrollbar {
+  display: none; /* Chrome, Safari */
+}
